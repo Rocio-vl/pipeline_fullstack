@@ -13,7 +13,7 @@ const req = http.request(option, res =>{
         process.exit(0);
     }else{
         console.log ("TEST Falló");}
-        process.exit(1);
+        process.exit(1); //ROCIO
 });
 
 req.on('error',()=>{
